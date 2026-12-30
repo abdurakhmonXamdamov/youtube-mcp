@@ -53,7 +53,7 @@ The free quota is **10,000 units a day**, which resets at midnight Pacific time.
 ### 2. Install and sign in
 
 ```bash
-git clone https://github.com/<you>/youtube-mcp && cd youtube-mcp
+git clone https://github.com/abdurakhmonXamdamov/youtube-mcp && cd youtube-mcp
 uv sync
 uv run youtube-mcp auth
 ```
@@ -77,10 +77,10 @@ claude mcp add youtube --scope user -- uv --directory /full/path/to/youtube-mcp 
 **Without cloning**, install straight from GitHub:
 
 ```bash
-claude mcp add youtube --scope user -- uvx --from git+https://github.com/<you>/youtube-mcp youtube-mcp
+claude mcp add youtube --scope user -- uvx --from git+https://github.com/abdurakhmonXamdamov/youtube-mcp youtube-mcp
 ```
 
-To sign in this way, run `uvx --from git+https://github.com/<you>/youtube-mcp youtube-mcp auth` once.
+To sign in this way, run `uvx --from git+https://github.com/abdurakhmonXamdamov/youtube-mcp youtube-mcp auth` once.
 
 **Claude Desktop / others**: add this to the client's MCP config:
 
